@@ -1,7 +1,7 @@
 {
   "lastRun" : {
-    "finishedAt" : "2026-12-05T20:05:38.689335333Z",
-    "startedAt" : "2026-12-05T19:51:47.987332578Z"
+    "finishedAt" : "2026-12-06T05:56:03.597899845Z",
+    "startedAt" : "2026-12-06T05:45:13.658971955Z"
   },
   "providers" : {
     "furlenco" : {
@@ -9,8 +9,8 @@
       "displayName" : "Furlenco",
       "error" : null,
       "integrationType" : "SCRAPE_BROWSER",
-      "lastAttemptAt" : "2026-12-05T20:05:38.555941405Z",
-      "lastSuccessAt" : "2026-12-05T20:05:38.555941405Z",
+      "lastAttemptAt" : "2026-12-06T05:56:03.466569128Z",
+      "lastSuccessAt" : "2026-12-06T05:56:03.466569128Z",
       "previousProductsFound" : 411,
       "productsFound" : 498,
       "status" : "DEGRADED",
@@ -26,8 +26,8 @@
       "displayName" : "Guarented",
       "error" : null,
       "integrationType" : "SCRAPE_BROWSER",
-      "lastAttemptAt" : "2026-12-05T20:05:38.545686235Z",
-      "lastSuccessAt" : "2026-12-05T20:05:38.545686235Z",
+      "lastAttemptAt" : "2026-12-06T05:56:03.455198504Z",
+      "lastSuccessAt" : "2026-12-06T05:56:03.455198504Z",
       "previousProductsFound" : 122,
       "productsFound" : 145,
       "status" : "DEGRADED",
