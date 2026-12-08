@@ -6,7 +6,7 @@
       "provider": "furlenco",
       "externalId": "177",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -18,7 +18,7 @@
       "provider": "furlenco",
       "externalId": "177",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -30,7 +30,7 @@
       "provider": "furlenco",
       "externalId": "177",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -42,7 +42,7 @@
       "provider": "furlenco",
       "externalId": "177",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -54,7 +54,7 @@
       "provider": "furlenco",
       "externalId": "177",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -66,7 +66,7 @@
       "provider": "furlenco",
       "externalId": "177",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -78,7 +78,7 @@
       "provider": "furlenco",
       "externalId": "178",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -87,6 +87,10 @@
         [
           "2026-11-12T19:41:32Z",
           58900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          60900
         ]
       ]
     },
@@ -94,7 +98,7 @@
       "provider": "furlenco",
       "externalId": "178",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -103,6 +107,10 @@
         [
           "2026-11-12T19:41:32Z",
           58900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          60900
         ]
       ]
     },
@@ -110,7 +118,7 @@
       "provider": "furlenco",
       "externalId": "178",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -119,6 +127,10 @@
         [
           "2026-11-12T19:41:32Z",
           58900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          60900
         ]
       ]
     },
@@ -126,7 +138,7 @@
       "provider": "furlenco",
       "externalId": "178",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -135,6 +147,10 @@
         [
           "2026-11-12T19:41:32Z",
           58900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          60900
         ]
       ]
     },
@@ -142,7 +158,7 @@
       "provider": "furlenco",
       "externalId": "178",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -151,6 +167,10 @@
         [
           "2026-11-12T19:41:32Z",
           58900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          60900
         ]
       ]
     },
@@ -158,7 +178,7 @@
       "provider": "furlenco",
       "externalId": "178",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -167,6 +187,10 @@
         [
           "2026-11-12T19:41:32Z",
           58900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          60900
         ]
       ]
     },
@@ -174,7 +198,7 @@
       "provider": "furlenco",
       "externalId": "179",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -186,7 +210,7 @@
       "provider": "furlenco",
       "externalId": "179",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -198,7 +222,7 @@
       "provider": "furlenco",
       "externalId": "179",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -210,7 +234,7 @@
       "provider": "furlenco",
       "externalId": "179",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -222,7 +246,7 @@
       "provider": "furlenco",
       "externalId": "179",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -234,7 +258,7 @@
       "provider": "furlenco",
       "externalId": "179",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -246,7 +270,7 @@
       "provider": "furlenco",
       "externalId": "180",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -258,7 +282,7 @@
       "provider": "furlenco",
       "externalId": "180",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -270,7 +294,7 @@
       "provider": "furlenco",
       "externalId": "180",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -282,7 +306,7 @@
       "provider": "furlenco",
       "externalId": "180",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -294,7 +318,7 @@
       "provider": "furlenco",
       "externalId": "180",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -306,7 +330,7 @@
       "provider": "furlenco",
       "externalId": "180",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -318,7 +342,7 @@
       "provider": "furlenco",
       "externalId": "181",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -330,7 +354,7 @@
       "provider": "furlenco",
       "externalId": "181",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -342,7 +366,7 @@
       "provider": "furlenco",
       "externalId": "181",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -354,7 +378,7 @@
       "provider": "furlenco",
       "externalId": "181",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -366,7 +390,7 @@
       "provider": "furlenco",
       "externalId": "181",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -378,7 +402,7 @@
       "provider": "furlenco",
       "externalId": "181",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -390,7 +414,7 @@
       "provider": "furlenco",
       "externalId": "182",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -402,7 +426,7 @@
       "provider": "furlenco",
       "externalId": "182",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -414,7 +438,7 @@
       "provider": "furlenco",
       "externalId": "182",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -426,7 +450,7 @@
       "provider": "furlenco",
       "externalId": "182",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -438,7 +462,7 @@
       "provider": "furlenco",
       "externalId": "182",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -450,7 +474,7 @@
       "provider": "furlenco",
       "externalId": "182",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -462,11 +486,15 @@
       "provider": "furlenco",
       "externalId": "183",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           59900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          61900
         ]
       ]
     },
@@ -474,11 +502,15 @@
       "provider": "furlenco",
       "externalId": "183",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           59900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          61900
         ]
       ]
     },
@@ -486,11 +518,15 @@
       "provider": "furlenco",
       "externalId": "183",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           59900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          61900
         ]
       ]
     },
@@ -498,11 +534,15 @@
       "provider": "furlenco",
       "externalId": "183",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           59900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          61900
         ]
       ]
     },
@@ -510,11 +550,15 @@
       "provider": "furlenco",
       "externalId": "183",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           59900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          61900
         ]
       ]
     },
@@ -522,11 +566,15 @@
       "provider": "furlenco",
       "externalId": "183",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           59900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          61900
         ]
       ]
     },
@@ -534,7 +582,7 @@
       "provider": "furlenco",
       "externalId": "184",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -546,7 +594,7 @@
       "provider": "furlenco",
       "externalId": "184",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -558,7 +606,7 @@
       "provider": "furlenco",
       "externalId": "184",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -570,7 +618,7 @@
       "provider": "furlenco",
       "externalId": "184",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -582,7 +630,7 @@
       "provider": "furlenco",
       "externalId": "184",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -594,7 +642,7 @@
       "provider": "furlenco",
       "externalId": "184",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -606,7 +654,7 @@
       "provider": "furlenco",
       "externalId": "185",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -618,7 +666,7 @@
       "provider": "furlenco",
       "externalId": "185",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -630,7 +678,7 @@
       "provider": "furlenco",
       "externalId": "185",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -642,7 +690,7 @@
       "provider": "furlenco",
       "externalId": "185",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -654,7 +702,7 @@
       "provider": "furlenco",
       "externalId": "185",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -666,7 +714,7 @@
       "provider": "furlenco",
       "externalId": "185",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -678,7 +726,7 @@
       "provider": "furlenco",
       "externalId": "187",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -690,7 +738,7 @@
       "provider": "furlenco",
       "externalId": "187",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -702,7 +750,7 @@
       "provider": "furlenco",
       "externalId": "187",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -714,7 +762,7 @@
       "provider": "furlenco",
       "externalId": "187",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -726,7 +774,7 @@
       "provider": "furlenco",
       "externalId": "187",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -738,7 +786,7 @@
       "provider": "furlenco",
       "externalId": "187",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -750,7 +798,7 @@
       "provider": "furlenco",
       "externalId": "188",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -762,7 +810,7 @@
       "provider": "furlenco",
       "externalId": "188",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -774,7 +822,7 @@
       "provider": "furlenco",
       "externalId": "188",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -786,7 +834,7 @@
       "provider": "furlenco",
       "externalId": "188",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -798,7 +846,7 @@
       "provider": "furlenco",
       "externalId": "188",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -810,7 +858,7 @@
       "provider": "furlenco",
       "externalId": "188",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -822,7 +870,7 @@
       "provider": "furlenco",
       "externalId": "3389",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -834,7 +882,7 @@
       "provider": "furlenco",
       "externalId": "3389",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -846,7 +894,7 @@
       "provider": "furlenco",
       "externalId": "3389",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -858,7 +906,7 @@
       "provider": "furlenco",
       "externalId": "3389",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -870,7 +918,7 @@
       "provider": "furlenco",
       "externalId": "3389",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -882,7 +930,7 @@
       "provider": "furlenco",
       "externalId": "3389",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -894,11 +942,15 @@
       "provider": "furlenco",
       "externalId": "3452",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           58900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          60900
         ]
       ]
     },
@@ -906,11 +958,15 @@
       "provider": "furlenco",
       "externalId": "3452",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           58900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          60900
         ]
       ]
     },
@@ -918,11 +974,15 @@
       "provider": "furlenco",
       "externalId": "3452",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           58900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          60900
         ]
       ]
     },
@@ -930,11 +990,15 @@
       "provider": "furlenco",
       "externalId": "3452",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           58900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          60900
         ]
       ]
     },
@@ -942,11 +1006,15 @@
       "provider": "furlenco",
       "externalId": "3452",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           58900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          60900
         ]
       ]
     },
@@ -954,11 +1022,15 @@
       "provider": "furlenco",
       "externalId": "3452",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           58900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          60900
         ]
       ]
     },
@@ -1038,7 +1110,7 @@
       "provider": "furlenco",
       "externalId": "3550",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1050,7 +1122,7 @@
       "provider": "furlenco",
       "externalId": "3550",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1062,7 +1134,7 @@
       "provider": "furlenco",
       "externalId": "3550",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1074,7 +1146,7 @@
       "provider": "furlenco",
       "externalId": "3550",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1086,7 +1158,7 @@
       "provider": "furlenco",
       "externalId": "3550",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1098,7 +1170,7 @@
       "provider": "furlenco",
       "externalId": "3550",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1110,7 +1182,7 @@
       "provider": "furlenco",
       "externalId": "3811",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1122,7 +1194,7 @@
       "provider": "furlenco",
       "externalId": "3811",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1134,7 +1206,7 @@
       "provider": "furlenco",
       "externalId": "3811",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1146,7 +1218,7 @@
       "provider": "furlenco",
       "externalId": "3811",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1158,7 +1230,7 @@
       "provider": "furlenco",
       "externalId": "3811",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1170,7 +1242,7 @@
       "provider": "furlenco",
       "externalId": "3811",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1182,7 +1254,7 @@
       "provider": "furlenco",
       "externalId": "3812",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1194,7 +1266,7 @@
       "provider": "furlenco",
       "externalId": "3812",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1206,7 +1278,7 @@
       "provider": "furlenco",
       "externalId": "3812",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1218,7 +1290,7 @@
       "provider": "furlenco",
       "externalId": "3812",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1230,7 +1302,7 @@
       "provider": "furlenco",
       "externalId": "3812",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1242,7 +1314,7 @@
       "provider": "furlenco",
       "externalId": "3812",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1326,7 +1398,7 @@
       "provider": "furlenco",
       "externalId": "3931",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1342,7 +1414,7 @@
       "provider": "furlenco",
       "externalId": "3931",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1358,7 +1430,7 @@
       "provider": "furlenco",
       "externalId": "3931",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1374,7 +1446,7 @@
       "provider": "furlenco",
       "externalId": "3931",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1390,7 +1462,7 @@
       "provider": "furlenco",
       "externalId": "3931",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1406,7 +1478,7 @@
       "provider": "furlenco",
       "externalId": "3931",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1566,7 +1638,7 @@
       "provider": "furlenco",
       "externalId": "4277",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1578,7 +1650,7 @@
       "provider": "furlenco",
       "externalId": "4277",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1590,7 +1662,7 @@
       "provider": "furlenco",
       "externalId": "4277",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1602,7 +1674,7 @@
       "provider": "furlenco",
       "externalId": "4277",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1614,7 +1686,7 @@
       "provider": "furlenco",
       "externalId": "4277",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1626,7 +1698,7 @@
       "provider": "furlenco",
       "externalId": "4277",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1638,7 +1710,7 @@
       "provider": "furlenco",
       "externalId": "4415",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1650,7 +1722,7 @@
       "provider": "furlenco",
       "externalId": "4415",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1662,7 +1734,7 @@
       "provider": "furlenco",
       "externalId": "4415",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1674,7 +1746,7 @@
       "provider": "furlenco",
       "externalId": "4415",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1686,7 +1758,7 @@
       "provider": "furlenco",
       "externalId": "4415",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1698,7 +1770,7 @@
       "provider": "furlenco",
       "externalId": "4415",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1710,7 +1782,7 @@
       "provider": "furlenco",
       "externalId": "4416",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1722,7 +1794,7 @@
       "provider": "furlenco",
       "externalId": "4416",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1734,7 +1806,7 @@
       "provider": "furlenco",
       "externalId": "4416",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1746,7 +1818,7 @@
       "provider": "furlenco",
       "externalId": "4416",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1758,7 +1830,7 @@
       "provider": "furlenco",
       "externalId": "4416",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1770,7 +1842,7 @@
       "provider": "furlenco",
       "externalId": "4416",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1782,7 +1854,7 @@
       "provider": "furlenco",
       "externalId": "4819",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1794,7 +1866,7 @@
       "provider": "furlenco",
       "externalId": "4819",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1806,7 +1878,7 @@
       "provider": "furlenco",
       "externalId": "4819",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1818,7 +1890,7 @@
       "provider": "furlenco",
       "externalId": "4819",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1830,7 +1902,7 @@
       "provider": "furlenco",
       "externalId": "4819",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1842,7 +1914,7 @@
       "provider": "furlenco",
       "externalId": "4819",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1854,7 +1926,7 @@
       "provider": "furlenco",
       "externalId": "5019",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1866,7 +1938,7 @@
       "provider": "furlenco",
       "externalId": "5019",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1878,7 +1950,7 @@
       "provider": "furlenco",
       "externalId": "5019",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1890,7 +1962,7 @@
       "provider": "furlenco",
       "externalId": "5019",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1902,7 +1974,7 @@
       "provider": "furlenco",
       "externalId": "5019",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1914,7 +1986,7 @@
       "provider": "furlenco",
       "externalId": "5019",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -1926,11 +1998,15 @@
       "provider": "furlenco",
       "externalId": "5020",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           231900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          236900
         ]
       ]
     },
@@ -1938,11 +2014,15 @@
       "provider": "furlenco",
       "externalId": "5020",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           231900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          236900
         ]
       ]
     },
@@ -1950,11 +2030,15 @@
       "provider": "furlenco",
       "externalId": "5020",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           231900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          236900
         ]
       ]
     },
@@ -1962,11 +2046,15 @@
       "provider": "furlenco",
       "externalId": "5020",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           231900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          236900
         ]
       ]
     },
@@ -1974,11 +2062,15 @@
       "provider": "furlenco",
       "externalId": "5020",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           231900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          236900
         ]
       ]
     },
@@ -1986,11 +2078,15 @@
       "provider": "furlenco",
       "externalId": "5020",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           231900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          236900
         ]
       ]
     },
@@ -1998,11 +2094,15 @@
       "provider": "furlenco",
       "externalId": "5033",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           137900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          142900
         ]
       ]
     },
@@ -2010,11 +2110,15 @@
       "provider": "furlenco",
       "externalId": "5033",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           137900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          142900
         ]
       ]
     },
@@ -2022,11 +2126,15 @@
       "provider": "furlenco",
       "externalId": "5033",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           137900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          142900
         ]
       ]
     },
@@ -2034,11 +2142,15 @@
       "provider": "furlenco",
       "externalId": "5033",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           137900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          142900
         ]
       ]
     },
@@ -2046,11 +2158,15 @@
       "provider": "furlenco",
       "externalId": "5033",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           137900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          142900
         ]
       ]
     },
@@ -2058,11 +2174,15 @@
       "provider": "furlenco",
       "externalId": "5033",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           137900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          142900
         ]
       ]
     },
@@ -2070,11 +2190,15 @@
       "provider": "furlenco",
       "externalId": "5034",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           349900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          379900
         ]
       ]
     },
@@ -2082,11 +2206,15 @@
       "provider": "furlenco",
       "externalId": "5034",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           349900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          379900
         ]
       ]
     },
@@ -2094,11 +2222,15 @@
       "provider": "furlenco",
       "externalId": "5034",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           349900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          379900
         ]
       ]
     },
@@ -2106,11 +2238,15 @@
       "provider": "furlenco",
       "externalId": "5034",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           349900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          379900
         ]
       ]
     },
@@ -2118,11 +2254,15 @@
       "provider": "furlenco",
       "externalId": "5034",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           349900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          379900
         ]
       ]
     },
@@ -2130,11 +2270,15 @@
       "provider": "furlenco",
       "externalId": "5034",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           349900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          379900
         ]
       ]
     },
@@ -2142,11 +2286,15 @@
       "provider": "furlenco",
       "externalId": "5040",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           331900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          359900
         ]
       ]
     },
@@ -2154,11 +2302,15 @@
       "provider": "furlenco",
       "externalId": "5040",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           331900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          359900
         ]
       ]
     },
@@ -2166,11 +2318,15 @@
       "provider": "furlenco",
       "externalId": "5040",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           331900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          359900
         ]
       ]
     },
@@ -2178,11 +2334,15 @@
       "provider": "furlenco",
       "externalId": "5040",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           331900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          359900
         ]
       ]
     },
@@ -2190,11 +2350,15 @@
       "provider": "furlenco",
       "externalId": "5040",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           331900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          359900
         ]
       ]
     },
@@ -2202,11 +2366,15 @@
       "provider": "furlenco",
       "externalId": "5040",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
           331900
+        ],
+        [
+          "2026-12-08T01:28:38Z",
+          359900
         ]
       ]
     },
@@ -2286,7 +2454,7 @@
       "provider": "furlenco",
       "externalId": "5775",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -2302,7 +2470,7 @@
       "provider": "furlenco",
       "externalId": "5775",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -2318,7 +2486,7 @@
       "provider": "furlenco",
       "externalId": "5775",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -2334,7 +2502,7 @@
       "provider": "furlenco",
       "externalId": "5775",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -2350,7 +2518,7 @@
       "provider": "furlenco",
       "externalId": "5775",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -2366,7 +2534,7 @@
       "provider": "furlenco",
       "externalId": "5775",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-06T03:15:57Z",
@@ -2382,7 +2550,7 @@
       "provider": "guarented",
       "externalId": "recliner-olive",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-10-09T18:12:37Z",
@@ -2394,7 +2562,7 @@
       "provider": "guarented",
       "externalId": "recliner-olive",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-10-09T18:12:37Z",
@@ -2406,7 +2574,7 @@
       "provider": "guarented",
       "externalId": "recliner-olive",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-10-09T18:12:37Z",
@@ -2418,7 +2586,7 @@
       "provider": "guarented",
       "externalId": "recliner-olive",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-10-09T18:12:37Z",
@@ -2430,7 +2598,7 @@
       "provider": "guarented",
       "externalId": "recliner-olive",
       "tenureMonths": 18,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-10-09T18:12:37Z",
@@ -2442,7 +2610,7 @@
       "provider": "guarented",
       "externalId": "recliner-olive",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-10-09T18:12:37Z",
@@ -2454,7 +2622,7 @@
       "provider": "rentomojo",
       "externalId": "115186",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2466,7 +2634,7 @@
       "provider": "rentomojo",
       "externalId": "115186",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2478,7 +2646,7 @@
       "provider": "rentomojo",
       "externalId": "115186",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2490,7 +2658,7 @@
       "provider": "rentomojo",
       "externalId": "115186",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2502,7 +2670,7 @@
       "provider": "rentomojo",
       "externalId": "115186",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2514,7 +2682,7 @@
       "provider": "rentomojo",
       "externalId": "115336",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2526,7 +2694,7 @@
       "provider": "rentomojo",
       "externalId": "115336",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2538,7 +2706,7 @@
       "provider": "rentomojo",
       "externalId": "115336",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2550,7 +2718,7 @@
       "provider": "rentomojo",
       "externalId": "115336",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2562,7 +2730,7 @@
       "provider": "rentomojo",
       "externalId": "115336",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2574,7 +2742,7 @@
       "provider": "rentomojo",
       "externalId": "115337",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2586,7 +2754,7 @@
       "provider": "rentomojo",
       "externalId": "115337",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2598,7 +2766,7 @@
       "provider": "rentomojo",
       "externalId": "115337",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2610,7 +2778,7 @@
       "provider": "rentomojo",
       "externalId": "115337",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2622,7 +2790,7 @@
       "provider": "rentomojo",
       "externalId": "115337",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2634,7 +2802,7 @@
       "provider": "rentomojo",
       "externalId": "115912",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2646,7 +2814,7 @@
       "provider": "rentomojo",
       "externalId": "115912",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2658,7 +2826,7 @@
       "provider": "rentomojo",
       "externalId": "115912",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2670,7 +2838,7 @@
       "provider": "rentomojo",
       "externalId": "115912",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2682,7 +2850,7 @@
       "provider": "rentomojo",
       "externalId": "115912",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2694,7 +2862,7 @@
       "provider": "rentomojo",
       "externalId": "3112",
       "tenureMonths": 3,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2706,7 +2874,7 @@
       "provider": "rentomojo",
       "externalId": "3112",
       "tenureMonths": 6,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2718,7 +2886,7 @@
       "provider": "rentomojo",
       "externalId": "3112",
       "tenureMonths": 9,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2730,7 +2898,7 @@
       "provider": "rentomojo",
       "externalId": "3112",
       "tenureMonths": 12,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
@@ -2742,7 +2910,7 @@
       "provider": "rentomojo",
       "externalId": "3112",
       "tenureMonths": 24,
-      "lastSeen": "2026-12-07T06:21:29Z",
+      "lastSeen": "2026-12-08T01:28:38Z",
       "points": [
         [
           "2026-09-03T22:52:59+05:30",
