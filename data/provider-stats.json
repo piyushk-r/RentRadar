@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-14T03:26:51Z",
+  "asOf": "2026-12-15T09:41:53Z",
   "providers": {
     "furlenco": {
       "successRate30d": 1,
-      "samples": 48
+      "samples": 46
     },
     "guarented": {
       "successRate30d": 1,
-      "samples": 48
+      "samples": 46
     },
     "rentomojo": {
       "successRate30d": 1,
