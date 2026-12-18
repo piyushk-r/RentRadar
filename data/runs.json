@@ -1,7 +1,7 @@
 {
   "lastRun" : {
-    "finishedAt" : "2026-12-17T17:55:56.747411983Z",
-    "startedAt" : "2026-12-17T17:38:16.983349664Z"
+    "finishedAt" : "2026-12-18T17:34:26.362315951Z",
+    "startedAt" : "2026-12-18T17:22:19.641739979Z"
   },
   "providers" : {
     "furlenco" : {
@@ -9,8 +9,8 @@
       "displayName" : "Furlenco",
       "error" : null,
       "integrationType" : "SCRAPE_BROWSER",
-      "lastAttemptAt" : "2026-12-17T17:55:56.549019240Z",
-      "lastSuccessAt" : "2026-12-17T17:55:56.549019240Z",
+      "lastAttemptAt" : "2026-12-18T17:34:26.210424065Z",
+      "lastSuccessAt" : "2026-12-18T17:34:26.210424065Z",
       "previousProductsFound" : 409,
       "productsFound" : 495,
       "status" : "DEGRADED",
@@ -22,24 +22,19 @@
       ]
     },
     "guarented" : {
-      "coverageDeltaPercent" : 14,
+      "coverageDeltaPercent" : 24,
       "displayName" : "Guarented",
       "error" : null,
       "integrationType" : "SCRAPE_BROWSER",
-      "lastAttemptAt" : "2026-12-17T17:55:56.535929406Z",
-      "lastSuccessAt" : "2026-12-17T17:55:56.535929406Z",
-      "previousProductsFound" : 122,
-      "productsFound" : 139,
+      "lastAttemptAt" : "2026-12-18T17:34:26.197925105Z",
+      "lastSuccessAt" : "2026-12-18T17:34:26.197925105Z",
+      "previousProductsFound" : 116,
+      "productsFound" : 144,
       "status" : "DEGRADED",
       "warnings" : [
-        "https://www.guarented.com/bangalore/rent/furniture/beds/rubberwood-double-bed-white-and-brown: Timeout 30000ms exceeded",
-        "https://www.guarented.com/bangalore/rent/appliances/fridges/double-door-fridge: Timeout 20000ms exceeded",
-        "https://www.guarented.com/bangalore/rent/appliances/fridges/single-door-fridge: Timeout 20000ms exceeded",
-        "https://www.guarented.com/bangalore/rent/furniture/sofas/velvet-sofa-3-seater-blue: Timeout 30000ms exceeded",
-        "https://www.guarented.com/bangalore/rent/furniture/sofas/aria-3-seater-sofa-black: Timeout 30000ms exceeded",
-        "https://www.guarented.com/bangalore/rent/furniture/sofas/aria-5-seater-sofa-button-tufted: Timeout 20000ms exceeded",
+        "https://www.guarented.com/bangalore/rent/furniture/beds/eden-upholstered-bed-sandstone: Timeout 30000ms exceeded",
         "https://www.guarented.com/bangalore/rent/furniture/wardrobes/wardrobe-storage: Timeout 20000ms exceeded",
-        "21 listing(s) below match confidence — sent to review queue"
+        "20 listing(s) below match confidence — sent to review queue"
       ]
     },
     "rentomojo" : {
