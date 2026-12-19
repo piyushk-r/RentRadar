@@ -1,7 +1,7 @@
 {
   "lastRun" : {
-    "finishedAt" : "2026-12-18T17:34:26.362315951Z",
-    "startedAt" : "2026-12-18T17:22:19.641739979Z"
+    "finishedAt" : "2026-12-19T04:04:33.219750812Z",
+    "startedAt" : "2026-12-19T03:49:46.189174804Z"
   },
   "providers" : {
     "furlenco" : {
@@ -9,8 +9,8 @@
       "displayName" : "Furlenco",
       "error" : null,
       "integrationType" : "SCRAPE_BROWSER",
-      "lastAttemptAt" : "2026-12-18T17:34:26.210424065Z",
-      "lastSuccessAt" : "2026-12-18T17:34:26.210424065Z",
+      "lastAttemptAt" : "2026-12-19T04:04:33.006002594Z",
+      "lastSuccessAt" : "2026-12-19T04:04:33.006002594Z",
       "previousProductsFound" : 409,
       "productsFound" : 495,
       "status" : "DEGRADED",
@@ -22,19 +22,18 @@
       ]
     },
     "guarented" : {
-      "coverageDeltaPercent" : 24,
+      "coverageDeltaPercent" : 19,
       "displayName" : "Guarented",
       "error" : null,
       "integrationType" : "SCRAPE_BROWSER",
-      "lastAttemptAt" : "2026-12-18T17:34:26.197925105Z",
-      "lastSuccessAt" : "2026-12-18T17:34:26.197925105Z",
-      "previousProductsFound" : 116,
-      "productsFound" : 144,
+      "lastAttemptAt" : "2026-12-19T04:04:32.992537818Z",
+      "lastSuccessAt" : "2026-12-19T04:04:32.992537818Z",
+      "previousProductsFound" : 122,
+      "productsFound" : 145,
       "status" : "DEGRADED",
       "warnings" : [
-        "https://www.guarented.com/bangalore/rent/furniture/beds/eden-upholstered-bed-sandstone: Timeout 30000ms exceeded",
         "https://www.guarented.com/bangalore/rent/furniture/wardrobes/wardrobe-storage: Timeout 20000ms exceeded",
-        "20 listing(s) below match confidence — sent to review queue"
+        "21 listing(s) below match confidence — sent to review queue"
       ]
     },
     "rentomojo" : {
