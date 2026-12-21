@@ -1,33 +1,28 @@
 {
   "lastRun" : {
-    "finishedAt" : "2026-12-21T04:07:19.813349757Z",
-    "startedAt" : "2026-12-21T03:54:54.425221291Z"
+    "finishedAt" : "2026-12-21T21:02:24.681517161Z",
+    "startedAt" : "2026-12-21T20:46:58.194455189Z"
   },
   "providers" : {
     "furlenco" : {
-      "coverageDeltaPercent" : 21,
+      "coverageDeltaPercent" : null,
       "displayName" : "Furlenco",
-      "error" : null,
+      "error" : "BED: robots.txt unreachable for www.furlenco.com (HTTP 503 for https://www.furlenco.com/robots.txt) — refusing to crawl; the host may not serve this network; REFRIGERATOR: robots.txt unreachable for www.furlenco.com (HTTP 503 for https://www.furlenco.com/robots.txt) — refusing to crawl; the host may not serve this network; WASHING_MACHINE: robots.txt unreachable for www.furlenco.com (HTTP 503 for https://www.furlenco.com/robots.txt) — refusing to crawl; the host may not serve this network; SOFA: robots.txt unreachable for www.furlenco.com (HTTP 503 for https://www.furlenco.com/robots.txt) — refusing to crawl; the host may not serve this network; WARDROBE: robots.txt unreachable for www.furlenco.com (HTTP 503 for https://www.furlenco.com/robots.txt) — refusing to crawl; the host may not serve this network; STUDY_TABLE: robots.txt unreachable for www.furlenco.com (HTTP 503 for https://www.furlenco.com/robots.txt) — refusing to crawl; the host may not serve this network; OFFICE_CHAIR: robots.txt unreachable for www.furlenco.com (HTTP 503 for https://www.furlenco.com/robots.txt) — refusing to crawl; the host may not serve this network; DINING_TABLE: robots.txt unreachable for www.furlenco.com (HTTP 503 for https://www.furlenco.com/robots.txt) — refusing to crawl; the host may not serve this network; TV: robots.txt unreachable for www.furlenco.com (HTTP 503 for https://www.furlenco.com/robots.txt) — refusing to crawl; the host may not serve this network; MICROWAVE: robots.txt unreachable for www.furlenco.com (HTTP 503 for https://www.furlenco.com/robots.txt) — refusing to crawl; the host may not serve this network",
       "integrationType" : "SCRAPE_BROWSER",
-      "lastAttemptAt" : "2026-12-21T04:07:19.714166701Z",
+      "lastAttemptAt" : "2026-12-21T21:02:24.511602875Z",
       "lastSuccessAt" : "2026-12-21T04:07:19.714166701Z",
       "previousProductsFound" : 409,
-      "productsFound" : 495,
-      "status" : "DEGRADED",
-      "warnings" : [
-        "https://www.furlenco.com/rent/products/mono-mid-back-office-chair-with-mesh-back---fixed-arms-in-black-color-4394-rent: no published price on the card",
-        "https://www.furlenco.com/rent/products/cruxe-office-study-chair-black-216-rent: no published price on the card",
-        "https://www.furlenco.com/rent/products/robo-office-study-chair-221-rent: no published price on the card",
-        "58 listing(s) below match confidence — sent to review queue"
-      ]
+      "productsFound" : 0,
+      "status" : "FAILED",
+      "warnings" : [ ]
     },
     "guarented" : {
       "coverageDeltaPercent" : 19,
       "displayName" : "Guarented",
       "error" : null,
       "integrationType" : "SCRAPE_BROWSER",
-      "lastAttemptAt" : "2026-12-21T04:07:19.703461343Z",
-      "lastSuccessAt" : "2026-12-21T04:07:19.703461343Z",
+      "lastAttemptAt" : "2026-12-21T21:02:24.498177838Z",
+      "lastSuccessAt" : "2026-12-21T21:02:24.498177838Z",
       "previousProductsFound" : 122,
       "productsFound" : 145,
       "status" : "DEGRADED",
