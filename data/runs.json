@@ -1,24 +1,24 @@
 {
   "lastRun" : {
-    "finishedAt" : "2026-12-22T05:40:19.645932412Z",
-    "startedAt" : "2026-12-22T05:30:26.994280795Z"
+    "finishedAt" : "2026-12-22T18:59:04.873741102Z",
+    "startedAt" : "2026-12-22T18:44:55.056135414Z"
   },
   "providers" : {
     "furlenco" : {
-      "coverageDeltaPercent" : 21,
+      "coverageDeltaPercent" : 20,
       "displayName" : "Furlenco",
       "error" : null,
       "integrationType" : "SCRAPE_BROWSER",
-      "lastAttemptAt" : "2026-12-22T05:40:19.494201782Z",
-      "lastSuccessAt" : "2026-12-22T05:40:19.494201782Z",
+      "lastAttemptAt" : "2026-12-22T18:59:04.737466543Z",
+      "lastSuccessAt" : "2026-12-22T18:59:04.737466543Z",
       "previousProductsFound" : 409,
-      "productsFound" : 495,
+      "productsFound" : 492,
       "status" : "DEGRADED",
       "warnings" : [
         "https://www.furlenco.com/rent/products/mono-mid-back-office-chair-with-mesh-back---fixed-arms-in-black-color-4394-rent: no published price on the card",
         "https://www.furlenco.com/rent/products/cruxe-office-study-chair-black-216-rent: no published price on the card",
         "https://www.furlenco.com/rent/products/robo-office-study-chair-221-rent: no published price on the card",
-        "58 listing(s) below match confidence — sent to review queue"
+        "55 listing(s) below match confidence — sent to review queue"
       ]
     },
     "guarented" : {
@@ -26,8 +26,8 @@
       "displayName" : "Guarented",
       "error" : null,
       "integrationType" : "SCRAPE_BROWSER",
-      "lastAttemptAt" : "2026-12-22T05:40:19.482760384Z",
-      "lastSuccessAt" : "2026-12-22T05:40:19.482760384Z",
+      "lastAttemptAt" : "2026-12-22T18:59:04.728737039Z",
+      "lastSuccessAt" : "2026-12-22T18:59:04.728737039Z",
       "previousProductsFound" : 122,
       "productsFound" : 145,
       "status" : "DEGRADED",
