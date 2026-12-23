@@ -1,7 +1,7 @@
 {
   "lastRun" : {
-    "finishedAt" : "2026-12-23T04:59:10.657877242Z",
-    "startedAt" : "2026-12-23T04:44:51.323533704Z"
+    "finishedAt" : "2026-12-23T18:51:39.447685058Z",
+    "startedAt" : "2026-12-23T18:38:57.505712065Z"
   },
   "providers" : {
     "furlenco" : {
@@ -9,10 +9,10 @@
       "displayName" : "Furlenco",
       "error" : null,
       "integrationType" : "SCRAPE_BROWSER",
-      "lastAttemptAt" : "2026-12-23T04:59:10.464250905Z",
-      "lastSuccessAt" : "2026-12-23T04:59:10.464250905Z",
+      "lastAttemptAt" : "2026-12-23T18:51:39.233859262Z",
+      "lastSuccessAt" : "2026-12-23T18:51:39.233859262Z",
       "previousProductsFound" : 409,
-      "productsFound" : 492,
+      "productsFound" : 491,
       "status" : "DEGRADED",
       "warnings" : [
         "https://www.furlenco.com/rent/products/mono-mid-back-office-chair-with-mesh-back---fixed-arms-in-black-color-4394-rent: no published price on the card",
@@ -26,8 +26,8 @@
       "displayName" : "Guarented",
       "error" : null,
       "integrationType" : "SCRAPE_BROWSER",
-      "lastAttemptAt" : "2026-12-23T04:59:10.450943295Z",
-      "lastSuccessAt" : "2026-12-23T04:59:10.450943295Z",
+      "lastAttemptAt" : "2026-12-23T18:51:39.216675950Z",
+      "lastSuccessAt" : "2026-12-23T18:51:39.216675950Z",
       "previousProductsFound" : 122,
       "productsFound" : 145,
       "status" : "DEGRADED",
