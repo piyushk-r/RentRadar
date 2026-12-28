@@ -4361,6 +4361,16 @@
       "providerUrl" : "https://www.furlenco.com/rent/products/olivia-solid-wood-4-seater-dining-set-in-walnut-finish-6170-rent"
     },
     {
+      "canonicalProductId" : "office-chair",
+      "confidence" : 0.85,
+      "externalId" : "6323",
+      "matchedAt" : "2026-12-28T21:59:20.095593029Z",
+      "matchedBy" : "auto",
+      "provider" : "furlenco",
+      "providerName" : "Vento Office Chair",
+      "providerUrl" : "https://www.furlenco.com/rent/products/vento-office-chair-6323-rent"
+    },
+    {
       "canonicalProductId" : "bed-queen",
       "confidence" : 0.9,
       "externalId" : "7",
